@@ -5,7 +5,15 @@
     aria-label="Детальна інформація"
   >
     <span>Деталі</span>
-    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <svg
+      class="w-3 h-3"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
       <polyline points="9 18 15 12 9 6" />
     </svg>
   </button>

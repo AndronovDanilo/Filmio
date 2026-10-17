@@ -38,7 +38,9 @@
               class="flex flex-col items-center justify-center py-32"
             >
               <div class="w-12 h-12 rounded-full border-4 border-indigo-500/20 border-t-indigo-500 animate-spin" />
-              <p class="text-sm font-medium text-slate-400 mt-4 animate-pulse">Завантаження фільмів...</p>
+              <p class="text-sm font-medium text-slate-400 mt-4 animate-pulse">
+                Завантаження фільмів...
+              </p>
             </div>
           </main>
         </div>

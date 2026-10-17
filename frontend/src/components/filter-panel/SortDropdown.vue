@@ -7,10 +7,31 @@
       @click="isOpenFilter = !isOpenFilter"
     >
       <div class="flex items-center gap-2.5">
-        <svg class="w-4 h-4 text-indigo-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="4" y1="6" x2="20" y2="6" />
-          <line x1="4" y1="12" x2="14" y2="12" />
-          <line x1="4" y1="18" x2="8" y2="18" />
+        <svg
+          class="w-4 h-4 text-indigo-400"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <line
+            x1="4"
+            y1="6"
+            x2="20"
+            y2="6"
+          />
+          <line
+            x1="4"
+            y1="12"
+            x2="14"
+            y2="12"
+          />
+          <line
+            x1="4"
+            y1="18"
+            x2="8"
+            y2="18"
+          />
         </svg>
         <span class="text-sm font-semibold">Сортування</span>
       </div>
@@ -55,7 +76,13 @@
           </option>
         </select>
         <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-400">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <svg
+            class="w-4 h-4"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
             <polyline points="6 9 12 15 18 9" />
           </svg>
         </div>

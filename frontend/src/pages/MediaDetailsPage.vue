@@ -27,7 +27,12 @@
               stroke="currentColor"
               viewBox="0 0 24 24"
             >
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7" />
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2.5"
+                d="M15 19l-7-7 7-7"
+              />
             </svg>
             <span>Назад до списку</span>
           </button>
@@ -41,8 +46,18 @@
             class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#F5C518]/10 hover:bg-[#F5C518]/20 border border-[#F5C518]/30 transition-all text-[#F5C518] text-xs font-bold uppercase tracking-wider"
           >
             <span>IMDb Profile</span>
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            <svg
+              class="w-3.5 h-3.5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+              />
             </svg>
           </a>
         </div>
@@ -57,8 +72,11 @@
                 class="w-full h-auto rounded-xl object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                 :src="'https://image.tmdb.org/t/p/original' + detailsFilmsData.poster_path"
                 :alt="detailsFilmsData.title"
-              />
-              <div v-else class="w-full aspect-[2/3] bg-slate-800 rounded-xl flex items-center justify-center text-slate-500">
+              >
+              <div
+                v-else
+                class="w-full aspect-[2/3] bg-slate-800 rounded-xl flex items-center justify-center text-slate-500"
+              >
                 Немає постера
               </div>
 
@@ -67,7 +85,10 @@
                 v-if="detailsFilmsData.vote_average"
                 class="absolute top-4 right-4 flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#0B0F19]/85 backdrop-blur-md border border-amber-500/30 text-amber-400 font-bold text-sm shadow-lg"
               >
-                <svg class="w-4 h-4 fill-amber-400" viewBox="0 0 20 20">
+                <svg
+                  class="w-4 h-4 fill-amber-400"
+                  viewBox="0 0 20 20"
+                >
                   <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                 </svg>
                 <span>{{ detailsFilmsData.vote_average.toFixed(1) }}</span>
@@ -101,17 +122,43 @@
               </span>
 
               <!-- Release Date -->
-              <div v-if="detailsFilmsData.release_date" class="flex items-center gap-1.5 px-3 py-1 rounded-md bg-white/[0.04] border border-white/[0.06] text-xs text-slate-300">
-                <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              <div
+                v-if="detailsFilmsData.release_date"
+                class="flex items-center gap-1.5 px-3 py-1 rounded-md bg-white/[0.04] border border-white/[0.06] text-xs text-slate-300"
+              >
+                <svg
+                  class="w-3.5 h-3.5 text-slate-400"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
                 </svg>
                 <span>{{ detailsFilmsData.release_date }}</span>
               </div>
 
               <!-- Duration -->
-              <div v-if="detailsFilmsData.runtime" class="flex items-center gap-1.5 px-3 py-1 rounded-md bg-white/[0.04] border border-white/[0.06] text-xs text-slate-300">
-                <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              <div
+                v-if="detailsFilmsData.runtime"
+                class="flex items-center gap-1.5 px-3 py-1 rounded-md bg-white/[0.04] border border-white/[0.06] text-xs text-slate-300"
+              >
+                <svg
+                  class="w-3.5 h-3.5 text-slate-400"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
                 </svg>
                 <span>{{ getDurationMedia }}</span>
               </div>
@@ -139,7 +186,10 @@
                 glow-color="#f59e0b"
                 :show-rating="false"
               />
-              <span v-if="detailsFilmsData.vote_count" class="text-xs text-slate-400">
+              <span
+                v-if="detailsFilmsData.vote_count"
+                class="text-xs text-slate-400"
+              >
                 ({{ detailsFilmsData.vote_count.toLocaleString() }} голосів)
               </span>
             </div>
@@ -168,7 +218,9 @@
                   💰
                 </div>
                 <div>
-                  <div class="text-xs text-slate-400 font-medium uppercase tracking-wider">Бюджет</div>
+                  <div class="text-xs text-slate-400 font-medium uppercase tracking-wider">
+                    Бюджет
+                  </div>
                   <div class="text-lg font-bold text-white">
                     ${{ (detailsFilmsData.budget / 1_000_000).toFixed(2) }} млн
                   </div>
@@ -183,7 +235,9 @@
                   📈
                 </div>
                 <div>
-                  <div class="text-xs text-slate-400 font-medium uppercase tracking-wider">Касові збори</div>
+                  <div class="text-xs text-slate-400 font-medium uppercase tracking-wider">
+                    Касові збори
+                  </div>
                   <div class="text-lg font-bold text-white">
                     ${{ (detailsFilmsData.revenue / 1_000_000).toFixed(2) }} млн
                   </div>
@@ -208,7 +262,6 @@ import { getDetailsMovies } from "@/services/movieService";
 
 import HomeFooter from "@/components/sections/HomeFooter.vue";
 import StarRating from "vue-star-rating";
-import buttonPrev from "@/components/UI/buttonPrev";
 
 const router = useRouter();
 const route = useRoute();
